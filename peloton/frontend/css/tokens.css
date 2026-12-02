@@ -1,0 +1,65 @@
+/* Peloton — Tour de France Merch Color System (Maillot Jaune Yellow + Carbon Asphalt + Jersey Accents) */
+:root {
+  /* Carbon Asphalt Dark Theme (Default) */
+  --bg: #0D0E12;
+  --surface: #15171D;
+  --elevated: #1E212B;
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 209, 0, 0.32);
+  --text: #FFFFFF;
+  --text-2: #B0B6C6;
+  --text-3: #6E768A;
+
+  /* Tour Merch Palette (Independent — No Official Logos/Trademarks) */
+  --accent: #FFD100;         /* Maillot Jaune Tour Yellow */
+  --accent-ink: #0D0E12;
+  --accent-soft: rgba(255, 209, 0, 0.16);
+  --accent-glow: rgba(255, 209, 0, 0.34);
+
+  /* Jersey Classification Semantic Colors */
+  --jersey-yellow: #FFD100;
+  --jersey-green: #00A859;   /* Sprint Points Green */
+  --jersey-polka: #E62E2D;   /* KOM Polka-Dot Red */
+  --jersey-white: #FFFFFF;   /* Young Rider White */
+
+  /* Data Palette aligned to Tour Merch */
+  --c-focus: #FFD100;
+  --c-comp: #00A859;
+  --c-tert: #E62E2D;
+  --c-muted: #5A6275;
+  --c-grid: rgba(255, 255, 255, 0.07);
+
+  --nav-bg: rgba(13, 14, 18, 0.88);
+  --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.45), 0 12px 30px rgba(0, 0, 0, 0.34);
+  --shadow-pop: 0 16px 44px rgba(0, 0, 0, 0.62);
+
+  --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --s-1: 4px; --s-2: 8px; --s-3: 16px; --s-4: 24px; --s-5: 32px; --s-6: 48px;
+  --r-sm: 8px; --r-md: 12px; --r-lg: 18px; --r-pill: 999px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast: 150ms; --t-base: 220ms;
+}
+
+[data-theme="light"] {
+  --bg: #F7F7F5;
+  --surface: #FFFFFF;
+  --elevated: #EFEFEA;
+  --border: rgba(13, 14, 18, 0.10);
+  --border-strong: rgba(13, 14, 18, 0.22);
+  --text: #0D0E12;
+  --text-2: #4B5263;
+  --text-3: #6E768A;
+  --accent: #E5BC00;
+  --accent-ink: #0D0E12;
+  --jersey-white: #0D0E12;
+  --c-grid: rgba(13, 14, 18, 0.08);
+  --nav-bg: rgba(247, 247, 245, 0.90);
+  --shadow-card: 0 2px 6px rgba(13, 14, 18, 0.05), 0 8px 24px rgba(13, 14, 18, 0.06);
+  --shadow-pop: 0 14px 36px rgba(13, 14, 18, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

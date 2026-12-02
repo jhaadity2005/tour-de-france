@@ -1,0 +1,562 @@
+{
+  "total_rows": 1449,
+  "duplicate_rows": 0,
+  "duplicate_pct": 0.0,
+  "missing_by_column": {
+    "stage_id": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "year": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "stage_number": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "stage_date": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "start_city": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "finish_city": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "stage_type": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "distance_km": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "elevation_gain_m": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "max_altitude_m": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "steepest_gradient_pct": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "climbs_last_30km": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "climbs_json": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "weather_severity": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "winner_id": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "winner_name": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "avg_speed_kmh": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "is_rest_day_after": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "is_simulated": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "dataset_id": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    }
+  },
+  "outliers": {
+    "distance_km": {
+      "outlier_count": 245,
+      "min": 6.3,
+      "max": 234.9
+    },
+    "elevation_gain_m": {
+      "outlier_count": 0,
+      "min": 40.0,
+      "max": 4898.0
+    },
+    "avg_speed_kmh": {
+      "outlier_count": 1,
+      "min": 18.0,
+      "max": 49.2
+    }
+  },
+  "per_edition_coverage": [
+    {
+      "year": 1903,
+      "count": 6
+    },
+    {
+      "year": 1904,
+      "count": 6
+    },
+    {
+      "year": 1905,
+      "count": 12
+    },
+    {
+      "year": 1906,
+      "count": 12
+    },
+    {
+      "year": 1907,
+      "count": 12
+    },
+    {
+      "year": 1908,
+      "count": 12
+    },
+    {
+      "year": 1909,
+      "count": 12
+    },
+    {
+      "year": 1910,
+      "count": 12
+    },
+    {
+      "year": 1911,
+      "count": 12
+    },
+    {
+      "year": 1912,
+      "count": 12
+    },
+    {
+      "year": 1913,
+      "count": 12
+    },
+    {
+      "year": 1914,
+      "count": 12
+    },
+    {
+      "year": 1919,
+      "count": 12
+    },
+    {
+      "year": 1920,
+      "count": 12
+    },
+    {
+      "year": 1921,
+      "count": 12
+    },
+    {
+      "year": 1922,
+      "count": 12
+    },
+    {
+      "year": 1923,
+      "count": 12
+    },
+    {
+      "year": 1924,
+      "count": 12
+    },
+    {
+      "year": 1925,
+      "count": 12
+    },
+    {
+      "year": 1926,
+      "count": 12
+    },
+    {
+      "year": 1927,
+      "count": 12
+    },
+    {
+      "year": 1928,
+      "count": 12
+    },
+    {
+      "year": 1929,
+      "count": 12
+    },
+    {
+      "year": 1930,
+      "count": 12
+    },
+    {
+      "year": 1931,
+      "count": 12
+    },
+    {
+      "year": 1932,
+      "count": 12
+    },
+    {
+      "year": 1933,
+      "count": 12
+    },
+    {
+      "year": 1934,
+      "count": 12
+    },
+    {
+      "year": 1935,
+      "count": 12
+    },
+    {
+      "year": 1936,
+      "count": 12
+    },
+    {
+      "year": 1937,
+      "count": 12
+    },
+    {
+      "year": 1938,
+      "count": 12
+    },
+    {
+      "year": 1939,
+      "count": 12
+    },
+    {
+      "year": 1947,
+      "count": 12
+    },
+    {
+      "year": 1948,
+      "count": 12
+    },
+    {
+      "year": 1949,
+      "count": 12
+    },
+    {
+      "year": 1950,
+      "count": 12
+    },
+    {
+      "year": 1951,
+      "count": 12
+    },
+    {
+      "year": 1952,
+      "count": 12
+    },
+    {
+      "year": 1953,
+      "count": 12
+    },
+    {
+      "year": 1954,
+      "count": 12
+    },
+    {
+      "year": 1955,
+      "count": 12
+    },
+    {
+      "year": 1956,
+      "count": 12
+    },
+    {
+      "year": 1957,
+      "count": 12
+    },
+    {
+      "year": 1958,
+      "count": 12
+    },
+    {
+      "year": 1959,
+      "count": 12
+    },
+    {
+      "year": 1960,
+      "count": 12
+    },
+    {
+      "year": 1961,
+      "count": 12
+    },
+    {
+      "year": 1962,
+      "count": 12
+    },
+    {
+      "year": 1963,
+      "count": 12
+    },
+    {
+      "year": 1964,
+      "count": 12
+    },
+    {
+      "year": 1965,
+      "count": 12
+    },
+    {
+      "year": 1966,
+      "count": 12
+    },
+    {
+      "year": 1967,
+      "count": 12
+    },
+    {
+      "year": 1968,
+      "count": 12
+    },
+    {
+      "year": 1969,
+      "count": 12
+    },
+    {
+      "year": 1970,
+      "count": 12
+    },
+    {
+      "year": 1971,
+      "count": 12
+    },
+    {
+      "year": 1972,
+      "count": 12
+    },
+    {
+      "year": 1973,
+      "count": 12
+    },
+    {
+      "year": 1974,
+      "count": 12
+    },
+    {
+      "year": 1975,
+      "count": 12
+    },
+    {
+      "year": 1976,
+      "count": 12
+    },
+    {
+      "year": 1977,
+      "count": 12
+    },
+    {
+      "year": 1978,
+      "count": 12
+    },
+    {
+      "year": 1979,
+      "count": 12
+    },
+    {
+      "year": 1980,
+      "count": 12
+    },
+    {
+      "year": 1981,
+      "count": 12
+    },
+    {
+      "year": 1982,
+      "count": 12
+    },
+    {
+      "year": 1983,
+      "count": 12
+    },
+    {
+      "year": 1984,
+      "count": 12
+    },
+    {
+      "year": 1985,
+      "count": 12
+    },
+    {
+      "year": 1986,
+      "count": 12
+    },
+    {
+      "year": 1987,
+      "count": 12
+    },
+    {
+      "year": 1988,
+      "count": 12
+    },
+    {
+      "year": 1989,
+      "count": 12
+    },
+    {
+      "year": 1990,
+      "count": 12
+    },
+    {
+      "year": 1991,
+      "count": 12
+    },
+    {
+      "year": 1992,
+      "count": 12
+    },
+    {
+      "year": 1993,
+      "count": 12
+    },
+    {
+      "year": 1994,
+      "count": 12
+    },
+    {
+      "year": 1995,
+      "count": 12
+    },
+    {
+      "year": 1996,
+      "count": 12
+    },
+    {
+      "year": 1997,
+      "count": 12
+    },
+    {
+      "year": 1998,
+      "count": 12
+    },
+    {
+      "year": 1999,
+      "count": 12
+    },
+    {
+      "year": 2000,
+      "count": 12
+    },
+    {
+      "year": 2001,
+      "count": 12
+    },
+    {
+      "year": 2002,
+      "count": 12
+    },
+    {
+      "year": 2003,
+      "count": 12
+    },
+    {
+      "year": 2004,
+      "count": 12
+    },
+    {
+      "year": 2005,
+      "count": 12
+    },
+    {
+      "year": 2006,
+      "count": 12
+    },
+    {
+      "year": 2007,
+      "count": 12
+    },
+    {
+      "year": 2008,
+      "count": 12
+    },
+    {
+      "year": 2009,
+      "count": 12
+    },
+    {
+      "year": 2010,
+      "count": 12
+    },
+    {
+      "year": 2011,
+      "count": 12
+    },
+    {
+      "year": 2012,
+      "count": 12
+    },
+    {
+      "year": 2013,
+      "count": 12
+    },
+    {
+      "year": 2014,
+      "count": 12
+    },
+    {
+      "year": 2015,
+      "count": 21
+    },
+    {
+      "year": 2016,
+      "count": 21
+    },
+    {
+      "year": 2017,
+      "count": 21
+    },
+    {
+      "year": 2018,
+      "count": 21
+    },
+    {
+      "year": 2019,
+      "count": 21
+    },
+    {
+      "year": 2020,
+      "count": 21
+    },
+    {
+      "year": 2021,
+      "count": 21
+    },
+    {
+      "year": 2022,
+      "count": 21
+    },
+    {
+      "year": 2023,
+      "count": 21
+    },
+    {
+      "year": 2024,
+      "count": 21
+    },
+    {
+      "year": 2025,
+      "count": 21
+    },
+    {
+      "year": 2026,
+      "count": 18
+    }
+  ],
+  "year_min": 1903,
+  "year_max": 2026,
+  "ambiguous_names": [],
+  "ambiguous_count": 0
+}

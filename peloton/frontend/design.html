@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Peloton — Design System</title><link rel="stylesheet" href="/static/css/tokens.css" /><link rel="stylesheet" href="/static/css/app.css" /></head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark">P</span><span>Peloton Design System</span></a><div class="topbar-actions"><a class="btn btn-sm" href="/charts.html">Chart Gallery</a><a class="btn btn-sm" href="/">App</a><button class="btn btn-sm" id="t">Toggle Theme</button></div></div></header>
+  <main class="container" id="root"></main>
+  <script type="module">
+    import { DataBadge, JerseyDot, RiderChip, StatCard, InsightCallout, CompareTray, UploadDropzone, JobProgress } from '/static/js/components/ui.js';
+    document.getElementById('t').addEventListener('click', () => { document.documentElement.dataset.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; });
+    document.getElementById('root').innerHTML = `
+      <h1 class="page-question">Peloton Design Tokens &amp; Component Library</h1>
+      <div class="grid grid-4" style="margin-bottom:20px;">
+        ${StatCard({ label: 'Editions', value: '113', sub: '1903–2026', badge: DataBadge('real') })}
+        ${StatCard({ label: 'Derived VAM', value: '1,680 m/h', sub: 'Never models watts', badge: DataBadge('derived') })}
+        ${StatCard({ label: '1999–2005 GC', value: 'Vacated', sub: 'Official vs Original toggle', badge: DataBadge('amended') })}
+        ${StatCard({ label: 'Stage Telemetry', value: 'Simulated', sub: 'Seeded simulator', badge: DataBadge('simulated') })}
+      </div>
+      <div class="card" style="margin-bottom:20px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+        ${JerseyDot('yellow', 42)} ${JerseyDot('green', 18)} ${JerseyDot('polka', 12)} ${JerseyDot('white', 9)}
+        ${RiderChip('Henri Moreau', 0)} ${RiderChip('Tadej Novak', 1, 'r2')}
+      </div>
+      ${CompareTray([{ rider_id: '1', name: 'Henri Moreau' }, { rider_id: '2', name: 'Tadej Novak' }])}
+      ${InsightCallout('Golden Yellow (#F2C230) is reserved strictly for the focus rider and primary actions; jersey colors are paired with explicit labels.', 'Color Governance')}
+      <div class="grid grid-2" style="margin-top:20px;">${UploadDropzone('d1')}${JobProgress({ label: 'Ingesting tdf_stages.csv', pct: 72, status: 'running' })}</div>
+    `;
+  </script>
+</body>
+</html>

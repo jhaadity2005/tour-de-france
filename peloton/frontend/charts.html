@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Peloton — Chart Gallery</title><link rel="stylesheet" href="/static/css/tokens.css" /><link rel="stylesheet" href="/static/css/app.css" /></head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark">P</span><span>Peloton Chart Gallery</span></a><div class="topbar-actions"><a class="btn btn-sm" href="/design.html">Design System</a><a class="btn btn-sm" href="/">App</a><button class="btn btn-sm" id="t">Toggle Theme</button></div></div></header>
+  <main class="container">
+    <h1 class="page-question">Peloton Chart &amp; Map Verification Harness</h1>
+    <div class="grid grid-2">
+      <div class="card"><h3>Synced Stage Map</h3><div id="cm"></div></div>
+      <div class="card"><h3>Elevation Profile</h3><div id="cp"></div></div>
+      <div class="card"><h3>8-Metric Rider Radar</h3><div id="cr"></div></div>
+      <div class="card"><h3>Era Speed Box Plot</h3><div id="cb"></div></div>
+    </div>
+  </main>
+  <script type="module">
+    import { renderSyncedMapAndProfile, renderRadarChart, renderBoxPlot } from '/static/vendor/peloton-charts.js';
+    const draw = () => {
+      const coords = Array.from({ length: 30 }, (_, i) => [5.7 + i * 0.04, 45.0 + Math.sin(i / 5) * 0.15, Math.round(400 + 1800 * Math.sin(i / 29 * Math.PI) ** 2), +(i * 6.2).toFixed(1)]);
+      renderSyncedMapAndProfile(document.getElementById('cm'), document.getElementById('cp'), coords, [{ name: 'Col du Galibier', cat: 'HC', km_mark: 112 }], { start_city: 'Grenoble', finish_city: "Alpe d'Huez" });
+      renderRadarChart(document.getElementById('cr'), ['Wins', 'Podiums', 'Mtn', 'TT', 'Sprint', 'Cons', 'Attack', 'Long'], [{ name: 'Rider A', values: [85, 90, 94, 86, 52, 91, 84, 78] }, { name: 'Rider B', values: [72, 65, 62, 92, 88, 76, 70, 82] }]);
+      renderBoxPlot(document.getElementById('cb'), [{ name: '1970s', values: [35.2, 36.1, 36.8, 37.4] }, { name: '1990s', values: [38.9, 39.5, 40.1, 40.8] }, { name: '2020s', values: [41.2, 41.8, 42.3, 42.9] }]);
+    };
+    document.getElementById('t').addEventListener('click', () => { document.documentElement.dataset.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; draw(); });
+    draw();
+  </script>
+</body>
+</html>

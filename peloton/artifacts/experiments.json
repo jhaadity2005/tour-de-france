@@ -1,0 +1,52 @@
+[
+  {
+    "run_id": "pel_pers_01",
+    "model": "GC Persistence Baseline",
+    "hyperparams": {
+      "scale": 0.65
+    },
+    "roc_auc": 0.9087,
+    "log_loss": 0.3055
+  },
+  {
+    "run_id": "pel_log_02",
+    "model": "Logistic Regression",
+    "hyperparams": {
+      "l2": 0.04
+    },
+    "roc_auc": 0.9456,
+    "log_loss": 0.2237
+  },
+  {
+    "run_id": "pel_gbdt_03",
+    "model": "XGBoost / GBDT",
+    "hyperparams": {
+      "n_estimators": 32,
+      "lr": 0.14
+    },
+    "roc_auc": 0.9393,
+    "log_loss": 0.2166
+  },
+  {
+    "run_id": "pel_mlp_04",
+    "model": "Dual-Head Race MLP",
+    "hyperparams": {
+      "hidden": [
+        28,
+        14
+      ],
+      "l2": 0.003
+    },
+    "roc_auc": 0.9551,
+    "log_loss": 0.1833
+  },
+  {
+    "run_id": "pel_ens_05",
+    "model": "Ensemble (MLP+GBDT+Log)",
+    "hyperparams": {
+      "weights": "0.45/0.35/0.20"
+    },
+    "roc_auc": 0.9575,
+    "log_loss": 0.1946
+  }
+]

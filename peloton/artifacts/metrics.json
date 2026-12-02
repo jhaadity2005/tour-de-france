@@ -1,0 +1,629 @@
+{
+  "split": {
+    "train_years": "1903-1991",
+    "val_years": "1992-2008",
+    "test_years": "2009-2025",
+    "forward_2026_rows": 393
+  },
+  "models": {
+    "gc_persistence": {
+      "accuracy": 0.8758,
+      "log_loss": 0.3055,
+      "brier_score": 0.0905,
+      "roc_auc": 0.9087,
+      "confusion_matrix": [
+        [
+          5083,
+          666
+        ],
+        [
+          161,
+          748
+        ]
+      ],
+      "calibration": [
+        {
+          "mean_pred": 0.0143,
+          "observed": 0.0237,
+          "count": 4393
+        },
+        {
+          "mean_pred": 0.1645,
+          "observed": 0.0563,
+          "count": 284
+        },
+        {
+          "mean_pred": 0.2739,
+          "observed": 0.0601,
+          "count": 283
+        },
+        {
+          "mean_pred": 0.4195,
+          "observed": 0.0845,
+          "count": 284
+        },
+        {
+          "mean_pred": 0.5805,
+          "observed": 0.2261,
+          "count": 283
+        },
+        {
+          "mean_pred": 0.7261,
+          "observed": 0.3145,
+          "count": 283
+        },
+        {
+          "mean_pred": 0.8355,
+          "observed": 0.6036,
+          "count": 280
+        },
+        {
+          "mean_pred": 0.928,
+          "observed": 0.75,
+          "count": 568
+        }
+      ]
+    },
+    "logistic_regression": {
+      "accuracy": 0.9012,
+      "log_loss": 0.2237,
+      "brier_score": 0.0685,
+      "roc_auc": 0.9456,
+      "confusion_matrix": [
+        [
+          5727,
+          22
+        ],
+        [
+          636,
+          273
+        ]
+      ],
+      "calibration": [
+        {
+          "mean_pred": 0.0365,
+          "observed": 0.0099,
+          "count": 4464
+        },
+        {
+          "mean_pred": 0.1765,
+          "observed": 0.1356,
+          "count": 900
+        },
+        {
+          "mean_pred": 0.305,
+          "observed": 0.3698,
+          "count": 576
+        },
+        {
+          "mean_pred": 0.438,
+          "observed": 0.6076,
+          "count": 423
+        },
+        {
+          "mean_pred": 0.5517,
+          "observed": 0.9312,
+          "count": 276
+        },
+        {
+          "mean_pred": 0.6635,
+          "observed": 0.8333,
+          "count": 18
+        },
+        {
+          "mean_pred": 0.7751,
+          "observed": 1.0,
+          "count": 1
+        }
+      ]
+    },
+    "xgboost_gbdt": {
+      "accuracy": 0.9054,
+      "log_loss": 0.2166,
+      "brier_score": 0.0684,
+      "roc_auc": 0.9393,
+      "confusion_matrix": [
+        [
+          5506,
+          243
+        ],
+        [
+          387,
+          522
+        ]
+      ],
+      "calibration": [
+        {
+          "mean_pred": 0.0256,
+          "observed": 0.0196,
+          "count": 4804
+        },
+        {
+          "mean_pred": 0.166,
+          "observed": 0.1927,
+          "count": 737
+        },
+        {
+          "mean_pred": 0.2933,
+          "observed": 0.19,
+          "count": 100
+        },
+        {
+          "mean_pred": 0.4047,
+          "observed": 0.5238,
+          "count": 252
+        },
+        {
+          "mean_pred": 0.5764,
+          "observed": 0.6824,
+          "count": 765
+        }
+      ]
+    },
+    "mlp_gc": {
+      "accuracy": 0.9175,
+      "log_loss": 0.1833,
+      "brier_score": 0.057,
+      "roc_auc": 0.9551,
+      "confusion_matrix": [
+        [
+          5592,
+          157
+        ],
+        [
+          392,
+          517
+        ]
+      ],
+      "calibration": [
+        {
+          "mean_pred": 0.0212,
+          "observed": 0.0081,
+          "count": 4670
+        },
+        {
+          "mean_pred": 0.1784,
+          "observed": 0.1443,
+          "count": 603
+        },
+        {
+          "mean_pred": 0.3128,
+          "observed": 0.3184,
+          "count": 358
+        },
+        {
+          "mean_pred": 0.4352,
+          "observed": 0.4334,
+          "count": 353
+        },
+        {
+          "mean_pred": 0.5515,
+          "observed": 0.5755,
+          "count": 212
+        },
+        {
+          "mean_pred": 0.682,
+          "observed": 0.7389,
+          "count": 157
+        },
+        {
+          "mean_pred": 0.815,
+          "observed": 0.8757,
+          "count": 185
+        },
+        {
+          "mean_pred": 0.9176,
+          "observed": 0.975,
+          "count": 120
+        }
+      ]
+    },
+    "mlp_stage_top5": {
+      "accuracy": 0.8495,
+      "log_loss": 0.334,
+      "brier_score": 0.1042,
+      "roc_auc": 0.8958,
+      "confusion_matrix": [
+        [
+          4674,
+          469
+        ],
+        [
+          533,
+          982
+        ]
+      ],
+      "calibration": [
+        {
+          "mean_pred": 0.0491,
+          "observed": 0.0276,
+          "count": 3153
+        },
+        {
+          "mean_pred": 0.1781,
+          "observed": 0.117,
+          "count": 1145
+        },
+        {
+          "mean_pred": 0.3037,
+          "observed": 0.2465,
+          "count": 430
+        },
+        {
+          "mean_pred": 0.444,
+          "observed": 0.4301,
+          "count": 479
+        },
+        {
+          "mean_pred": 0.5615,
+          "observed": 0.5341,
+          "count": 558
+        },
+        {
+          "mean_pred": 0.6807,
+          "observed": 0.6886,
+          "count": 517
+        },
+        {
+          "mean_pred": 0.809,
+          "observed": 0.8427,
+          "count": 248
+        },
+        {
+          "mean_pred": 0.9055,
+          "observed": 0.9297,
+          "count": 128
+        }
+      ]
+    },
+    "ensemble_gc": {
+      "accuracy": 0.9186,
+      "log_loss": 0.1946,
+      "brier_score": 0.0595,
+      "roc_auc": 0.9575,
+      "confusion_matrix": [
+        [
+          5634,
+          115
+        ],
+        [
+          427,
+          482
+        ]
+      ],
+      "calibration": [
+        {
+          "mean_pred": 0.0283,
+          "observed": 0.006,
+          "count": 4642
+        },
+        {
+          "mean_pred": 0.1769,
+          "observed": 0.1743,
+          "count": 740
+        },
+        {
+          "mean_pred": 0.3077,
+          "observed": 0.3485,
+          "count": 373
+        },
+        {
+          "mean_pred": 0.4428,
+          "observed": 0.4575,
+          "count": 306
+        },
+        {
+          "mean_pred": 0.5557,
+          "observed": 0.6901,
+          "count": 284
+        },
+        {
+          "mean_pred": 0.6887,
+          "observed": 0.9126,
+          "count": 309
+        },
+        {
+          "mean_pred": 0.757,
+          "observed": 1.0,
+          "count": 4
+        }
+      ]
+    }
+  },
+  "by_era": [
+    {
+      "decade": "2000s",
+      "accuracy": 0.9111,
+      "log_loss": 0.2127,
+      "brier_score": 0.0665,
+      "roc_auc": 0.9233,
+      "confusion_matrix": [
+        [
+          230,
+          4
+        ],
+        [
+          20,
+          16
+        ]
+      ],
+      "calibration": [
+        {
+          "mean_pred": 0.0261,
+          "observed": 0.0386,
+          "count": 207
+        },
+        {
+          "mean_pred": 0.1698,
+          "observed": 0.2083,
+          "count": 24
+        },
+        {
+          "mean_pred": 0.2963,
+          "observed": 0.5,
+          "count": 10
+        },
+        {
+          "mean_pred": 0.4313,
+          "observed": 0.2222,
+          "count": 9
+        },
+        {
+          "mean_pred": 0.5505,
+          "observed": 0.4,
+          "count": 5
+        },
+        {
+          "mean_pred": 0.7061,
+          "observed": 0.8,
+          "count": 5
+        },
+        {
+          "mean_pred": 0.8191,
+          "observed": 1.0,
+          "count": 7
+        },
+        {
+          "mean_pred": 0.9148,
+          "observed": 1.0,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "decade": "2010s",
+      "accuracy": 0.9149,
+      "log_loss": 0.1898,
+      "brier_score": 0.0591,
+      "roc_auc": 0.9503,
+      "confusion_matrix": [
+        [
+          3027,
+          85
+        ],
+        [
+          222,
+          273
+        ]
+      ],
+      "calibration": [
+        {
+          "mean_pred": 0.0215,
+          "observed": 0.0107,
+          "count": 2515
+        },
+        {
+          "mean_pred": 0.1773,
+          "observed": 0.1277,
+          "count": 321
+        },
+        {
+          "mean_pred": 0.3135,
+          "observed": 0.3393,
+          "count": 224
+        },
+        {
+          "mean_pred": 0.4298,
+          "observed": 0.4127,
+          "count": 189
+        },
+        {
+          "mean_pred": 0.5534,
+          "observed": 0.5644,
+          "count": 101
+        },
+        {
+          "mean_pred": 0.6845,
+          "observed": 0.7349,
+          "count": 83
+        },
+        {
+          "mean_pred": 0.8144,
+          "observed": 0.8235,
+          "count": 102
+        },
+        {
+          "mean_pred": 0.9175,
+          "observed": 0.9861,
+          "count": 72
+        }
+      ]
+    },
+    {
+      "decade": "2020s",
+      "accuracy": 0.9216,
+      "log_loss": 0.1722,
+      "brier_score": 0.0534,
+      "roc_auc": 0.9645,
+      "confusion_matrix": [
+        [
+          2335,
+          68
+        ],
+        [
+          150,
+          228
+        ]
+      ],
+      "calibration": [
+        {
+          "mean_pred": 0.0202,
+          "observed": 0.0015,
+          "count": 1948
+        },
+        {
+          "mean_pred": 0.1804,
+          "observed": 0.1589,
+          "count": 258
+        },
+        {
+          "mean_pred": 0.3128,
+          "observed": 0.2661,
+          "count": 124
+        },
+        {
+          "mean_pred": 0.442,
+          "observed": 0.471,
+          "count": 155
+        },
+        {
+          "mean_pred": 0.5498,
+          "observed": 0.5943,
+          "count": 106
+        },
+        {
+          "mean_pred": 0.6772,
+          "observed": 0.7391,
+          "count": 69
+        },
+        {
+          "mean_pred": 0.8155,
+          "observed": 0.9342,
+          "count": 76
+        },
+        {
+          "mean_pred": 0.9179,
+          "observed": 0.9556,
+          "count": 45
+        }
+      ]
+    },
+    {
+      "decade": "2026 (Forward)",
+      "accuracy": 0.9389,
+      "log_loss": 0.1531,
+      "brier_score": 0.0478,
+      "roc_auc": 0.9725,
+      "confusion_matrix": [
+        [
+          330,
+          9
+        ],
+        [
+          15,
+          39
+        ]
+      ],
+      "calibration": [
+        {
+          "mean_pred": 0.0177,
+          "observed": 0.0034,
+          "count": 297
+        },
+        {
+          "mean_pred": 0.1775,
+          "observed": 0.2,
+          "count": 25
+        },
+        {
+          "mean_pred": 0.3263,
+          "observed": 0.3333,
+          "count": 12
+        },
+        {
+          "mean_pred": 0.4368,
+          "observed": 0.4545,
+          "count": 11
+        },
+        {
+          "mean_pred": 0.568,
+          "observed": 0.8,
+          "count": 15
+        },
+        {
+          "mean_pred": 0.6898,
+          "observed": 0.8889,
+          "count": 9
+        },
+        {
+          "mean_pred": 0.8048,
+          "observed": 0.6667,
+          "count": 15
+        },
+        {
+          "mean_pred": 0.9099,
+          "observed": 1.0,
+          "count": 9
+        }
+      ]
+    }
+  ],
+  "permutation_importance": [
+    {
+      "feature": "pre_gc_rank",
+      "importance": 0.16166
+    },
+    {
+      "feature": "pre_gc_gap_min",
+      "importance": 0.12801
+    },
+    {
+      "feature": "team_strength",
+      "importance": 0.0811
+    },
+    {
+      "feature": "rider_stage_type_hist",
+      "importance": 0.04369
+    },
+    {
+      "feature": "rider_overall_top5_rate",
+      "importance": 0.04215
+    },
+    {
+      "feature": "remaining_mtn_km",
+      "importance": 0.01749
+    },
+    {
+      "feature": "stage_progress_pct",
+      "importance": 0.00898
+    },
+    {
+      "feature": "stage_type_idx",
+      "importance": 0.00557
+    },
+    {
+      "feature": "stage_distance_km",
+      "importance": 0.00308
+    },
+    {
+      "feature": "remaining_tt_km",
+      "importance": 0.00228
+    },
+    {
+      "feature": "stage_difficulty_est",
+      "importance": 0.0019
+    },
+    {
+      "feature": "rider_age",
+      "importance": 0.00187
+    },
+    {
+      "feature": "stage_elevation_m",
+      "importance": 0.00096
+    },
+    {
+      "feature": "is_post_rest_day",
+      "importance": 0.00091
+    }
+  ]
+}

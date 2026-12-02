@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peloton — Tour de France Analytics &amp; Soft Computing (1903–2026)</title>
+  <link rel="stylesheet" href="/static/css/tokens.css" />
+  <link rel="stylesheet" href="/static/css/app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/editions"><span class="brand-mark">P</span><span>PELOTON</span></a>
+      <nav class="nav-links" aria-label="Primary clean-loop navigation">
+        <a class="nav-link" data-route="editions" href="#/editions">Editions &amp; Stages</a>
+        <a class="nav-link" data-route="riders" href="#/riders">Riders</a>
+        <a class="nav-link" data-route="compare" href="#/compare">Compare &amp; Dominance</a>
+        <a class="nav-link" data-route="lab" href="#/lab">Lab</a>
+        <a class="nav-link" data-route="data-studio" href="#/data-studio">Data Studio</a>
+      </nav>
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-sm" id="cmd-trigger">Search <span class="mono caption">Ctrl+K</span></button>
+        <button type="button" class="btn btn-sm" id="theme-toggle">Light</button>
+      </div>
+    </div>
+  </header>
+  <main class="container" id="app-root" aria-live="polite"></main>
+  <div id="cmd-host"></div>
+  <footer style="max-width:1200px;margin:0 auto;padding:16px 24px 40px;border-top:1px solid var(--border);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;" class="caption">
+    <span>Peloton Independent Cycling Analytics · Jersey-inspired palette, no official logos · Education only (not betting advice)</span>
+    <span><a href="/design.html" style="color:var(--text-2);margin-right:12px;">Design System</a><a href="/charts.html" style="color:var(--text-2);margin-right:12px;">Chart Gallery</a><a href="/docs" style="color:var(--text-2);">API Docs</a></span>
+  </footer>
+  <script type="module" src="/static/js/router.js"></script>
+</body>
+</html>

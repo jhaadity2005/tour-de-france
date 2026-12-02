@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "features": [
+    "pre_gc_rank",
+    "pre_gc_gap_min",
+    "rider_stage_type_hist",
+    "rider_overall_top5_rate",
+    "team_strength",
+    "rider_age",
+    "stage_type_idx",
+    "stage_distance_km",
+    "stage_elevation_m",
+    "stage_difficulty_est",
+    "remaining_mtn_km",
+    "remaining_tt_km",
+    "is_post_rest_day",
+    "stage_progress_pct"
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "best_weights": {
+    "distance": 0.01,
+    "elevation": 0.2655,
+    "final_climb": 0.1129,
+    "altitude": 0.6016,
+    "fatigue": 0.01
+  },
+  "hand_tuned_weights": {
+    "distance": 0.15,
+    "elevation": 0.35,
+    "final_climb": 0.25,
+    "altitude": 0.15,
+    "fatigue": 0.1
+  },
+  "comparison": {
+    "ga": {
+      "spearman_fitness": 0.83592
+    },
+    "hand_tuned": {
+      "spearman_fitness": 0.60112
+    },
+    "random_search": {
+      "spearman_fitness": 0.82355
+    }
+  },
+  "history": [
+    {
+      "generation": 1,
+      "best_fitness": 0.67932,
+      "mean_fitness": 0.55721,
+      "best_weights": {
+        "distance": 0.0827,
+        "elevation": 0.1504,
+        "final_climb": 0.2527,
+        "altitude": 0.4639,
+        "fatigue": 0.0503
+      }
+    },
+    {
+      "generation": 2,
+      "best_fitness": 0.67932,
+      "mean_fitness": 0.61319,
+      "best_weights": {
+        "distance": 0.0827,
+        "elevation": 0.1504,
+        "final_climb": 0.2527,
+        "altitude": 0.4639,
+        "fatigue": 0.0503
+      }
+    },
+    {
+      "generation": 3,
+      "best_fitness": 0.70258,
+      "mean_fitness": 0.63039,
+      "best_weights": {
+        "distance": 0.0125,
+        "elevation": 0.2054,
+        "final_climb": 0.0667,
+        "altitude": 0.4924,
+        "fatigue": 0.223
+      }
+    },
+    {
+      "generation": 4,
+      "best_fitness": 0.81275,
+      "mean_fitness": 0.66055,
+      "best_weights": {
+        "distance": 0.0212,
+        "elevation": 0.1524,
+        "final_climb": 0.1527,
+        "altitude": 0.6126,
+        "fatigue": 0.0611
+      }
+    },
+    {
+      "generation": 5,
+      "best_fitness": 0.81275,
+      "mean_fitness": 0.70141,
+      "best_weights": {
+        "distance": 0.0212,
+        "elevation": 0.1524,
+        "final_climb": 0.1527,
+        "altitude": 0.6126,
+        "fatigue": 0.0611
+      }
+    },
+    {
+      "generation": 6,
+      "best_fitness": 0.81998,
+      "mean_fitness": 0.7617,
+      "best_weights": {
+        "distance": 0.0118,
+        "elevation": 0.0525,
+        "final_climb": 0.1443,
+        "altitude": 0.7406,
+        "fatigue": 0.0507
+      }
+    },
+    {
+      "generation": 7,
+      "best_fitness": 0.83368,
+      "mean_fitness": 0.80584,
+      "best_weights": {
+        "distance": 0.01,
+        "elevation": 0.1754,
+        "final_climb": 0.0844,
+        "altitude": 0.7202,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 8,
+      "best_fitness": 0.83368,
+      "mean_fitness": 0.80262,
+      "best_weights": {
+        "distance": 0.01,
+        "elevation": 0.1754,
+        "final_climb": 0.0844,
+        "altitude": 0.7202,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 9,
+      "best_fitness": 0.83368,
+      "mean_fitness": 0.81922,
+      "best_weights": {
+        "distance": 0.01,
+        "elevation": 0.1754,
+        "final_climb": 0.0844,
+        "altitude": 0.7202,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 10,
+      "best_fitness": 0.83368,
+      "mean_fitness": 0.81578,
+      "best_weights": {
+        "distance": 0.01,
+        "elevation": 0.1754,
+        "final_climb": 0.0844,
+        "altitude": 0.7202,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 11,
+      "best_fitness": 0.835,
+      "mean_fitness": 0.82924,
+      "best_weights": {
+        "distance": 0.01,
+        "elevation": 0.2291,
+        "final_climb": 0.1527,
+        "altitude": 0.5982,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 12,
+      "best_fitness": 0.83548,
+      "mean_fitness": 0.83253,
+      "best_weights": {
+        "distance": 0.01,
+        "elevation": 0.2538,
+        "final_climb": 0.1677,
+        "altitude": 0.5585,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 13,
+      "best_fitness": 0.83585,
+      "mean_fitness": 0.82491,
+      "best_weights": {
+        "distance": 0.0109,
+        "elevation": 0.2646,
+        "final_climb": 0.0829,
+        "altitude": 0.6317,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 14,
+      "best_fitness": 0.83585,
+      "mean_fitness": 0.82445,
+      "best_weights": {
+        "distance": 0.0109,
+        "elevation": 0.2646,
+        "final_climb": 0.0829,
+        "altitude": 0.6317,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 15,
+      "best_fitness": 0.83585,
+      "mean_fitness": 0.8202,
+      "best_weights": {
+        "distance": 0.0109,
+        "elevation": 0.2646,
+        "final_climb": 0.0829,
+        "altitude": 0.6317,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 16,
+      "best_fitness": 0.83585,
+      "mean_fitness": 0.8295,
+      "best_weights": {
+        "distance": 0.0109,
+        "elevation": 0.2646,
+        "final_climb": 0.0829,
+        "altitude": 0.6317,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 17,
+      "best_fitness": 0.83587,
+      "mean_fitness": 0.8291,
+      "best_weights": {
+        "distance": 0.0108,
+        "elevation": 0.2607,
+        "final_climb": 0.0912,
+        "altitude": 0.6273,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 18,
+      "best_fitness": 0.83588,
+      "mean_fitness": 0.81523,
+      "best_weights": {
+        "distance": 0.0108,
+        "elevation": 0.2615,
+        "final_climb": 0.0933,
+        "altitude": 0.6244,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 19,
+      "best_fitness": 0.83588,
+      "mean_fitness": 0.80048,
+      "best_weights": {
+        "distance": 0.0108,
+        "elevation": 0.2615,
+        "final_climb": 0.0933,
+        "altitude": 0.6244,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 20,
+      "best_fitness": 0.83592,
+      "mean_fitness": 0.81478,
+      "best_weights": {
+        "distance": 0.01,
+        "elevation": 0.2655,
+        "final_climb": 0.1129,
+        "altitude": 0.6016,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 21,
+      "best_fitness": 0.83592,
+      "mean_fitness": 0.81953,
+      "best_weights": {
+        "distance": 0.01,
+        "elevation": 0.2655,
+        "final_climb": 0.1129,
+        "altitude": 0.6016,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 22,
+      "best_fitness": 0.83592,
+      "mean_fitness": 0.82442,
+      "best_weights": {
+        "distance": 0.01,
+        "elevation": 0.2655,
+        "final_climb": 0.1129,
+        "altitude": 0.6016,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 23,
+      "best_fitness": 0.83592,
+      "mean_fitness": 0.83169,
+      "best_weights": {
+        "distance": 0.01,
+        "elevation": 0.2655,
+        "final_climb": 0.1129,
+        "altitude": 0.6016,
+        "fatigue": 0.01
+      }
+    },
+    {
+      "generation": 24,
+      "best_fitness": 0.83592,
+      "mean_fitness": 0.82911,
+      "best_weights": {
+        "distance": 0.01,
+        "elevation": 0.2655,
+        "final_climb": 0.1129,
+        "altitude": 0.6016,
+        "fatigue": 0.01
+      }
+    }
+  ],
+  "rankings_before": [
+    {
+      "stage_id": "s_2009_03",
+      "year": 2009,
+      "stage_number": 3,
+      "start_city": "Grenoble",
+      "finish_city": "Saint-Etienne",
+      "stage_type": "mountain",
+      "diff_before": 87.9
+    },
+    {
+      "stage_id": "s_1987_09",
+      "year": 1987,
+      "stage_number": 9,
+      "start_city": "Nantes",
+      "finish_city": "Annecy",
+      "stage_type": "mountain",
+      "diff_before": 87.2
+    },
+    {
+      "stage_id": "s_2018_15",
+      "year": 2018,
+      "stage_number": 15,
+      "start_city": "Nice",
+      "finish_city": "Strasbourg",
+      "stage_type": "mountain",
+      "diff_before": 86.6
+    },
+    {
+      "stage_id": "s_1956_09",
+      "year": 1956,
+      "stage_number": 9,
+      "start_city": "Col du Tourmalet",
+      "finish_city": "Montpellier",
+      "stage_type": "mountain",
+      "diff_before": 86.5
+    },
+    {
+      "stage_id": "s_2002_09",
+      "year": 2002,
+      "stage_number": 9,
+      "start_city": "Bordeaux",
+      "finish_city": "Brest",
+      "stage_type": "mountain",
+      "diff_before": 86.1
+    },
+    {
+      "stage_id": "s_1930_09",
+      "year": 1930,
+      "stage_number": 9,
+      "start_city": "Alpe d'Huez",
+      "finish_city": "Roubaix",
+      "stage_type": "mountain",
+      "diff_before": 84.9
+    },
+    {
+      "stage_id": "s_2001_03",
+      "year": 2001,
+      "stage_number": 3,
+      "start_city": "Gap",
+      "finish_city": "Brest",
+      "stage_type": "mountain",
+      "diff_before": 84.9
+    },
+    {
+      "stage_id": "s_1992_06",
+      "year": 1992,
+      "stage_number": 6,
+      "start_city": "Bordeaux",
+      "finish_city": "Saint-Etienne",
+      "stage_type": "mountain",
+      "diff_before": 84.8
+    }
+  ],
+  "rankings_after": [
+    {
+      "stage_id": "s_1987_09",
+      "year": 1987,
+      "stage_number": 9,
+      "start_city": "Nantes",
+      "finish_city": "Annecy",
+      "stage_type": "mountain",
+      "diff_after": 97.1
+    },
+    {
+      "stage_id": "s_2015_09",
+      "year": 2015,
+      "stage_number": 9,
+      "start_city": "Brest",
+      "finish_city": "Nice",
+      "stage_type": "mountain",
+      "diff_after": 96.7
+    },
+    {
+      "stage_id": "s_1956_09",
+      "year": 1956,
+      "stage_number": 9,
+      "start_city": "Col du Tourmalet",
+      "finish_city": "Montpellier",
+      "stage_type": "mountain",
+      "diff_after": 96.6
+    },
+    {
+      "stage_id": "s_1927_03",
+      "year": 1927,
+      "stage_number": 3,
+      "start_city": "Nice",
+      "finish_city": "Paris",
+      "stage_type": "mountain",
+      "diff_after": 95.9
+    },
+    {
+      "stage_id": "s_1993_09",
+      "year": 1993,
+      "stage_number": 9,
+      "start_city": "Nantes",
+      "finish_city": "Marseille",
+      "stage_type": "mountain",
+      "diff_after": 95.4
+    },
+    {
+      "stage_id": "s_2006_06",
+      "year": 2006,
+      "stage_number": 6,
+      "start_city": "Paris",
+      "finish_city": "Grenoble",
+      "stage_type": "mountain",
+      "diff_after": 95.4
+    },
+    {
+      "stage_id": "s_1970_03",
+      "year": 1970,
+      "stage_number": 3,
+      "start_city": "Roubaix",
+      "finish_city": "Bordeaux",
+      "stage_type": "mountain",
+      "diff_after": 95.4
+    },
+    {
+      "stage_id": "s_1964_03",
+      "year": 1964,
+      "stage_number": 3,
+      "start_city": "Alpe d'Huez",
+      "finish_city": "Gap",
+      "stage_type": "mountain",
+      "diff_after": 95.2
+    }
+  ]
+}
